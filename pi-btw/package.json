@@ -1,0 +1,15 @@
+{
+  "name": "pi-btw",
+  "version": "1.0.0",
+  "description": "Ask a quick side question without interrupting the current pi conversation",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@mariozechner/pi-ai": "*",
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions/btw.ts"]
+  }
+}
