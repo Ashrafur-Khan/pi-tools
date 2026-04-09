@@ -4,7 +4,7 @@
  * Entry points:
  *   /btw <question>   — ask inline
  *   /btw              — opens an input prompt first
- *   Ctrl+B            — keyboard shortcut, opens input prompt
+ *   Ctrl+Q            — keyboard shortcut, opens input prompt
  *
  * The answer is shown in a dismissable overlay. The main agent keeps working.
  * Nothing is added to the session history.
@@ -119,9 +119,9 @@ export default function (pi: ExtensionAPI) {
 		},
 	});
 
-	// ── Ctrl+B shortcut ─────────────────────────────────────────────────
+	// ── Ctrl+Q shortcut ─────────────────────────────────────────────────
 
-	pi.registerShortcut("ctrl+b", {
+	pi.registerShortcut("ctrl+q", {
 		description: "Ask a quick side question (btw)",
 		handler: async (ctx) => {
 			if (!ctx.hasUI) return;

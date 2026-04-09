@@ -20,7 +20,7 @@ pi -e git:github.com/ashrafurkhan/pi-btw
 |---|---|
 | `/btw <question>` | Ask a question inline |
 | `/btw` | Opens an input prompt, then asks |
-| `Ctrl+B` | Keyboard shortcut — same as `/btw` |
+| `Ctrl+Q` | Keyboard shortcut — same as `/btw` |
 
 The answer appears in a scrollable overlay on top of whatever the agent is doing.
 
